@@ -1,0 +1,171 @@
+/* DBF Tek Solutions LLC — static site styles.
+   Self-hosted fonts only. No third-party requests, scripts, or CDNs. */
+
+@font-face {
+  font-family: "Libre Caslon Text";
+  src: url("../fonts/libre-caslon-text-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Libre Caslon Text";
+  src: url("../fonts/libre-caslon-text-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Libre Caslon Text";
+  src: url("../fonts/libre-caslon-text-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../fonts/ibm-plex-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("../fonts/ibm-plex-sans-latin-wght-italic.woff2") format("woff2");
+  font-weight: 100 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@page { size: letter; margin: 0.45in 0.5in 0.4in; }
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #1c1917;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 8.6pt;
+  line-height: 1.35;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.sheet { width: 100%; }
+header.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2.5px solid #0b1c2c;
+  padding-bottom: 8px;
+  margin-bottom: 9px;
+}
+.brand { display: flex; gap: 8px; align-items: center; }
+.mark { width: 28px; height: 28px; }
+.brand h1 {
+  font-family: "Libre Caslon Text", serif;
+  font-size: 16.5pt;
+  font-weight: 400;
+  margin: 0;
+  color: #0b1c2c;
+  line-height: 1;
+}
+.brand .sub {
+  font-size: 7pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #8c6a38;
+  font-weight: 600;
+  margin-top: 3px;
+}
+.doc-title {
+  text-align: right;
+  font-size: 8pt;
+  color: #0b1c2c;
+}
+.doc-title strong {
+  display: block;
+  font-family: "Libre Caslon Text", serif;
+  font-size: 12.5pt;
+  font-weight: 400;
+}
+.doc-title span {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 7.5pt;
+  letter-spacing: 0.02em;
+}
+h2 {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 7.4pt;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #0b1c2c;
+  border-bottom: 1px solid #d6cfc3;
+  margin: 8px 0 5px;
+  padding-bottom: 2px;
+}
+p { margin: 0 0 5px; }
+.columns {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 16px;
+}
+ul { margin: 0; padding: 0 0 0 13px; }
+li { margin: 0 0 3px; }
+li strong { color: #0b1c2c; }
+.ids {
+  width: 100%;
+  border-collapse: collapse;
+}
+.ids th, .ids td {
+  text-align: left;
+  vertical-align: top;
+  padding: 2px 0 3px;
+  border-bottom: 1px solid #ece8e1;
+}
+.ids th {
+  width: 38%;
+  font-weight: 600;
+  color: #5c6570;
+  font-size: 7.3pt;
+  padding-right: 8px;
+}
+.mono { font-family: "IBM Plex Mono", monospace; font-size: 7.6pt; }
+.note {
+  font-size: 7.3pt;
+  color: #3f464c;
+  background: #f3efe7;
+  padding: 6px 8px;
+  margin: 6px 0 0;
+  border-left: 2.5px solid #b0894f;
+}
+footer.legal {
+  margin-top: 8px;
+  border-top: 1px solid #0b1c2c;
+  padding-top: 5px;
+  font-size: 6.7pt;
+  color: #5c6570;
+  line-height: 1.35;
+}
+footer.legal p { margin: 0 0 2px; }
